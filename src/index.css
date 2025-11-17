@@ -1,0 +1,40 @@
+body {
+  font-family: Arial;
+  background: #f7f7f7;
+}
+
+.container {
+  width: 350px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+.list li {
+  background: #f1f1f1;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-right: 5px solid;
+}
+
+.plus {
+  border-right-color: green;
+}
+
+.minus {
+  border-right-color: red;
+}
+
+.btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: purple;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
